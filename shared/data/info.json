@@ -1,0 +1,382 @@
+{
+  "longitude": -90.048644,
+  "input_id": "6efb621c-7352-4a72-83e7-26d0f62f023e",
+  "link": "https://www.google.com/maps/place/West+Plumbing+LLC/data=!4m7!3m6!1s0x8620a727551cfb57:0x1f26039db6b22688!8m2!3d29.924724!4d-90.048644!16s%2Fg%2F12639z92g!19sChIJV_scVSenIIYRiCaytp0DJh8?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "2244485440200648328",
+  "title": "West Plumbing LLC",
+  "categories": [
+    "Plumber",
+    "Air conditioning contractor",
+    "Contractor",
+    "Gas installation service",
+    "HVAC contractor"
+  ],
+  "category": "Plumber",
+  "address": "1415 Hancock St, Gretna, LA 70053",
+  "open_hours": {
+    "Friday": [
+      "8 AM–4:30 PM"
+    ],
+    "Monday": [
+      "8 AM–4:30 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "8 AM–4:30 PM"
+    ],
+    "Tuesday": [
+      "8 AM–4:30 PM"
+    ],
+    "Wednesday": [
+      "8 AM–4:30 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(504) 382-0973",
+  "plus_code": "WXF2+VG Gretna, Louisiana",
+  "review_count": 90,
+  "review_rating": 4.3,
+  "reviews_per_rating": {
+    "1": 13,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 73
+  },
+  "latitude": 29.924723999999998,
+  "longtitude": -90.048644,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-JfZOll9Wpdxa-MyvWeCmRxz2UlywG4qZW8EdmSI3MqyIaT5tz-fpQKEhPGawN6hMq-z90TXxl4WPv9k9op9qDI1abn1ntNEcT2PEJye7y_cjCluOMOLC_XXjoMvrMll1f7gchlZjIcIx=w426-h240-k-no",
+  "timezone": "America/Chicago",
+  "price_range": "",
+  "data_id": "0x8620a727551cfb57:0x1f26039db6b22688",
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_q_S0tqgpfNfRDHRdD456A",
+  "place_id": "ChIJV_scVSenIIYRiCaytp0DJh8",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RS4XN2eGDMPtQWD67jUmFaXC7UwJ2gP2H0jelCWNLPacG2yEUv66dB4iDVK4l1YwhldtVGU-92sFtHI_HlMrJ3LSMK8Cl83MDkoT59OtTlURYJUrie9peE-jU0vmQXteXOIy01kD7487A-=w528-h298-k-no"
+    },
+    {
+      "title": "Latest",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLdD8eiV_83rwUBiWSrYDUu-tLEkWtXV-jYAvRBk92FwF5c_l7Dmb57KhYUc7RTSVtDQNgtvZ85LS90_v0fHdSogDqt0kUFEeD4OsitFVI_3qGuM1QnU1qCfljMeASSAg6G-vz2bs9BEjn=w298-h298-k-no"
+    },
+    {
+      "title": "Videos",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RS4XN2eGDMPtQWD67jUmFaXC7UwJ2gP2H0jelCWNLPacG2yEUv66dB4iDVK4l1YwhldtVGU-92sFtHI_HlMrJ3LSMK8Cl83MDkoT59OtTlURYJUrie9peE-jU0vmQXteXOIy01kD7487A-=w528-h298-k-no"
+    },
+    {
+      "title": "Inside",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REipgKnodo8Si3meDe0x53_SOnxBaYl1-QV2GppKUmV-wBs7Vqv0XwdPakeTiVI4jWjriIkLZewH1RdHsiMNJ-iCPgYrGtY6qtUs2RF04VxVfLSLc-8wyCPkO19i0Me4bvFWeES_gqxOX_=w397-h298-k-no"
+    },
+    {
+      "title": "Bathroom",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXVRFA9DAp3uPR2wOY2v_J6k93wz1C_0zlpQcIzcwADbqhuYJkmRQ8J-JaytC4EM50yW3mzI3QMePEVzVEiTn9oaY8RUq-cTQh1VhpWe7PZDtT3Sq9t3Batj1TGPklEkK7Nm4oJrM_H-Mp=w224-h298-k-no"
+    },
+    {
+      "title": "Pipe",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RRcPN0CbaaQKWv1FAtRpq6HF5Fh76OMBed3Us1fTVnvUTyux50HROl3VMfZPWuZ1l82emOMyRtPWtGNBp9lAQV98a7NbNjSS3yhtBdbrD2bpd6unRObO28uwDhmsbI7-LbzMp0wQ=w224-h298-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9cUUi8csW1Xy0LUdCO2AP0DxW2P2dT_ORo1bdejf2Mk9SvM_aRVDFYGnURR3Zod_inEGcIuPGoQ0mCjpO-iKfkZK9_rSJKHUjBLE3VaVE3D3bj3T6rjRDapCWpLoNsTLTEeEr9kAltOxu=w298-h298-k-no"
+    },
+    {
+      "title": "Street View & 360°",
+      "image": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_q_S0tqgpfNfRDHRdD456A&cb_client=maps_sv.tactile.gps&w=224&h=298&yaw=269.28793&pitch=0&thumbfov=100"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "116592784211921675725",
+    "name": "West Plumbing LLC (Owner)",
+    "link": "https://www.google.com/maps/contrib/116592784211921675725"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "1415 Hancock St",
+    "city": "Gretna",
+    "postal_code": "70053",
+    "state": "Louisiana",
+    "country": "US"
+  },
+  "credit_cards_accepted": [
+    "American Express",
+    "Discover",
+    "MasterCard",
+    "VISA"
+  ],
+  "about": [
+    {
+      "id": "service_options",
+      "name": "Service options",
+      "options": [
+        {
+          "name": "Onsite services",
+          "enabled": true
+        },
+        {
+          "name": "Language assistance",
+          "enabled": false,
+          "values": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offerings",
+      "name": "Offerings",
+      "options": [
+        {
+          "name": "Repair services",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "Payments",
+      "options": [
+        {
+          "name": "Credit cards",
+          "enabled": true,
+          "values": [
+            "American Express",
+            "Discover",
+            "MasterCard",
+            "VISA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parking",
+      "name": "Parking",
+      "options": [
+        {
+          "name": "Free parking lot",
+          "enabled": true
+        },
+        {
+          "name": "On-site parking",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Alicia Cassio",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJYZNj8m8PzLCx2-LBmYnQqPC-_OeTCFBMpC1q5Va0cK0BPyw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "West Services recently completed the construction of custom built-in shelves in my living room.  They are stunning.  The attention to detail by the entire crew was impeccable.  I had a set of built-ins that were here when we bought the house.  West matched the style perfectly, but these look better than the originals!  Highly recommend!!!",
+      "Images": null,
+      "When": "a week ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SMlJYYzFkMnRaTFdabmJWRjFabFphVEdOTlJWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107388997588423772307/reviews?hl=en-US",
+      "posted_at_unix_micros": 1795535058155986,
+      "updated_at_unix_micros": 1795535058155986,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "West Services recently completed the construction of custom built-in shelves in my living room.  They are stunning.  The attention to detail by the entire crew was impeccable.  I had a set of built-ins that were here when we bought the house.  West matched the style perfectly, but these look better than the originals!  Highly recommend!!!",
+      "text_translated": "",
+      "reply_text_original": "Your 5-star review made our day! Thanks for choosing us. We appreciate your and review.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1795537053000000,
+      "reply_updated_at_unix_micros": 1795540921000000,
+      "published_at": "2026-11-24T15:44:18.155986Z"
+    },
+    {
+      "Name": "André Johnson Sr.",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK-LNmOo6838kxFufrHvnImw7TDnxSKkw0Ud6OTbcLyXyQSbA=s120-c-rp-mo-br100",
+      "Rating": 2,
+      "Description": "I have a jacuzzi bathtub that bursted a pipe. The nice serviceman who came to my home said it couldn't be repaired, so I paid the trip charge. Before leaving, he took pictures of the model number and other information on the tub and looked it up in his computer. He told me the tub was still available, but someone in the office would call me with the estimate. Days went by so I went to the office and spoke with the desk lady, and she assured me I would hear from someone that afternoon. Wrong again! Now weeks later, I am not confident that this is a company that I can trust and depend to do a job at my home if I have to 'beg' it just to do an estimate.",
+      "Images": null,
+      "When": "2 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25VeFp6VTNibm8yYldscGQyRnNiRlZrTmtodU9FRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 2,
+      "author_url": "https://www.google.com/maps/contrib/117616394315098255467/reviews?hl=en-US",
+      "posted_at_unix_micros": 1794984606408602,
+      "updated_at_unix_micros": 1794984606408602,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have a jacuzzi bathtub that bursted a pipe. The nice serviceman who came to my home said it couldn't be repaired, so I paid the trip charge. Before leaving, he took pictures of the model number and other information on the tub and looked it up in his computer. He told me the tub was still available, but someone in the office would call me with the estimate. Days went by so I went to the office and spoke with the desk lady, and she assured me I would hear from someone that afternoon. Wrong again! Now weeks later, I am not confident that this is a company that I can trust and depend to do a job at my home if I have to 'beg' it just to do an estimate.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your honest review. We're committed to making improvements. We truly appreciate you leaving this review and holding us accountable. It was also a pleasure speaking with you today and allowing us to rectify the missed estimate to you.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1795010425000000,
+      "reply_updated_at_unix_micros": 1795105952000000,
+      "published_at": "2026-11-18T06:50:06.408602Z"
+    },
+    {
+      "Name": "Marilyn Brasset",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKcIhQ3DUmbov2JZ7NH5BC1VjRYgy1nLAkEIKN7L52syR2HVA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "The plumbers were great. They replaced the water heater in the attic and cleaned up well after themselves. They were also transparent and explained and documented their work.",
+      "Images": null,
+      "When": "2 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Zek1FSTRUMmRuTmpONlQzUm1hMDlWYkRneVgzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108936242454060218365/reviews?hl=en-US",
+      "posted_at_unix_micros": 1795012540373012,
+      "updated_at_unix_micros": 1795012540373012,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "The plumbers were great. They replaced the water heater in the attic and cleaned up well after themselves. They were also transparent and explained and documented their work.",
+      "text_translated": "",
+      "reply_text_original": "Mrs. Brasset, Your satisfaction is our reward. Thank you for the 5-star review and your continued business!",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1795015149000000,
+      "reply_updated_at_unix_micros": 1795098215000000,
+      "published_at": "2026-11-18T14:35:40.373012Z"
+    },
+    {
+      "Name": "Ronnie Earhart",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIU7NP8UE_m62uww5u5IgV5U-uVzzeYERa4blTQC44XS57u_A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Joe did a great job servicing and repairing my AC units. He took pictures that he showed me and explained what the issue was. Highly recommended.",
+      "Images": null,
+      "When": "2 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5UmNFRnlVRUU0UWtwcGJHVnpjV2xyYm5WRk1GRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100728409643074567931/reviews?hl=en-US",
+      "posted_at_unix_micros": 1795181880915500,
+      "updated_at_unix_micros": 1795181880915500,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Joe did a great job servicing and repairing my AC units. He took pictures that he showed me and explained what the issue was. Highly recommended.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for the high praise! We're glad you enjoyed our service.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1795184320000000,
+      "reply_updated_at_unix_micros": 1795184320000000,
+      "published_at": "2026-11-20T13:38:00.9155Z"
+    },
+    {
+      "Name": "Patricia Maone",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVX1CCp6vqO4yZapzfxAlE3PBvJwMXnMXUO9CqRWz-ftKil4tVw_w=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "Absolutely unacceptable experience from start to finish.\nI hired this company for what should have been a straightforward plumbing and shower surround installation. Instead, I’m left with property damage and a botched job that will cost even more to fix.\nFirst, they failed to properly measure or dry fit the shower surround before installation. As a result, there’s now a nearly 4-inch gap between the tub lip and the shower wall — completely unusable and clearly not up to any reasonable standard.\nIf that wasn’t enough, during the job, they drilled two holes through the shower wall into my closet, puncturing the wall and going straight through my clothing. Then they managed to flood the closet, damaging even more of my personal property.\nThere was no attention to detail, no proper planning, and clearly no quality control. I expected professional work and was met with carelessness and destruction. I cannot recommend this company to anyone — and I strongly suggest looking elsewhere if you value your home.\nAnd after all of this? They made no effort to fix their mistakes, despite multiple attempts in the last four months to reach out. No response, no accountability, and certainly no professionalism.",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLenQvvp3FynAURc4Aix3tZHgaDevWgXPVBO2czUgzuHaX9-fDw3iyOh2C5hk6MA7pcicLOGw96u63-LXKjrnxH3YWsLLiBZEU6UzCZX5IPuJxFxtuCmZf7cGCYgj8cbYb4Igf7Bkd5K4AaB=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLe8pH6Akx25b-g32jIePAqJTl2X9BXpcLhRFeGYR4vdWegVDM2wkb-ojPgUsBzW3PETnV8u8drt7VO0dtj_ifsp3gWce2O4UbFjVz_e_GqXu0XKE1g_6nXs5wQgVHoOijrxqTzAc5sRK2R-=k-no"
+      ],
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25RdFp6SkliM2Q1ZUZRMVYweHBkRkpQVmxKTGFWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/117960806807482518902/reviews?hl=en-US",
+      "posted_at_unix_micros": 1759958592249880,
+      "updated_at_unix_micros": 1759958592249880,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Absolutely unacceptable experience from start to finish.\nI hired this company for what should have been a straightforward plumbing and shower surround installation. Instead, I’m left with property damage and a botched job that will cost even more to fix.\nFirst, they failed to properly measure or dry fit the shower surround before installation. As a result, there’s now a nearly 4-inch gap between the tub lip and the shower wall — completely unusable and clearly not up to any reasonable standard.\nIf that wasn’t enough, during the job, they drilled two holes through the shower wall into my closet, puncturing the wall and going straight through my clothing. Then they managed to flood the closet, damaging even more of my personal property.\nThere was no attention to detail, no proper planning, and clearly no quality control. I expected professional work and was met with carelessness and destruction. I cannot recommend this company to anyone — and I strongly suggest looking elsewhere if you value your home.\nAnd after all of this? They made no effort to fix their mistakes, despite multiple attempts in the last four months to reach out. No response, no accountability, and certainly no professionalism.",
+      "text_translated": "",
+      "reply_text_original": "West Services\nI am very sorry you feel this way. We came out to install a customer supplied tub/shower surround. The customer had the walls open for us but did not have the wall slates removed to install the tub/shower surround. We cut out the slates at no additional charge to the customer. The tub surround is level but unfortunately the tub is not level. This was communicated with the customer at the time of our visit. The tub would need to be pulled and the floors leveled. But the customer didn't have that type of work in her budget. We gave another option of installing a pvc trim piece to cover the space between the tub and the walls. The customer did not want us to do this she was going to do it herself. When the customer couldn't find this trim she reached out to us to purchase and she would buy it from us and install it herself. We have purchased this trim and still have it, as the customer has not wanted to come purchase this trim.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1760014818000000,
+      "reply_updated_at_unix_micros": 1762204828000000,
+      "published_at": "2025-10-08T21:23:12.24988Z"
+    },
+    {
+      "Name": "JP WAGERS",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUBdJbAoJyy73wLnZNXHn9jJwciA4leJtU8QTtGs-9pMVk0Z1z_8A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Mr. Chris was amazing. Got the job done at 9 o’clock at night. You have a great team Chris Bobby and Josh thank you all so very much for getting it done !",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLehiEtz3PhuJ36xYTwyQ_1QL8m-rcq4XVSChtbZDJhSkiOrRkeYFP0RK_fdAxNCfakPcy0IitXhTYKKzEwV0cYYmtGhbBWnM0PQ-uvvhQBcgGOQr0A19maAyzLbHkWE8zi7DMU8iQm_0Ixb=k-no"
+      ],
+      "When": "6 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1WFEyOVJlVFJDWXpWTE1Hc3pjbmxYTmpsWFVHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104350897980733919508/reviews?hl=en-US",
+      "posted_at_unix_micros": 1778638057473626,
+      "updated_at_unix_micros": 1778638057473626,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Mr. Chris was amazing. Got the job done at 9 o’clock at night. You have a great team Chris Bobby and Josh thank you all so very much for getting it done !",
+      "text_translated": "",
+      "reply_text_original": "Thank you JP, We appreciate your business and google review. ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1778676884000000,
+      "reply_updated_at_unix_micros": 1778676884000000,
+      "published_at": "2026-05-13T02:07:37.473626Z"
+    },
+    {
+      "Name": "Melodie Phillips",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKXXzW_D4RpQSzAP7tIr3mfXcjZkydfc0jM2PIotfYTaYlh-Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I couldn’t be happier with the service we received! The crew was absolutely fantastic—professional, courteous, and extremely efficient. They arrived promptly, got right to work, and completed everything in a timely manner. It’s refreshing to work with a team that takes pride in what they do and values their customers’ time.\n\nFrom start to finish, the experience was excellent. Great crew, prompt service, and outstanding workmanship. I highly recommend them to anyone looking for reliable plumbing service. We will definitely use them again!",
+      "Images": null,
+      "When": "Edited 2 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toUmFqa3pZM00zZVVsUmVtaEhTWFpSZDE5NFIzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106363530972273189030/reviews?hl=en-US",
+      "posted_at_unix_micros": 1770205837499719,
+      "updated_at_unix_micros": 1794942853519191,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I couldn’t be happier with the service we received! The crew was absolutely fantastic—professional, courteous, and extremely efficient. They arrived promptly, got right to work, and completed everything in a timely manner. It’s refreshing to work with a team that takes pride in what they do and values their customers’ time.\n\nFrom start to finish, the experience was excellent. Great crew, prompt service, and outstanding workmanship. I highly recommend them to anyone looking for reliable plumbing service. We will definitely use them again!",
+      "text_translated": "",
+      "reply_text_original": "We appreciate your 5-star rating! It's wonderful to know we met your expectations.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1770215491000000,
+      "reply_updated_at_unix_micros": 1770215491000000,
+      "published_at": "2026-02-04T11:50:37.499719Z"
+    },
+    {
+      "Name": "GERALD VEDROS",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKDeF8YybPXcEe6whvXufLZ54Yxx9DUlhJg5xN6V0zyZOnIjA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Happen late afternoon on a Saturday....they were able to come out and replace my hot water heater before 8:00.  Completed the job in less than 3 hrs. Chris and Bobby were great.",
+      "Images": null,
+      "When": "6 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poNFMyTmFZVFJVWDB4bVRVZEViRTFWYVdKaWEzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112389638967236673343/reviews?hl=en-US",
+      "posted_at_unix_micros": 1778979669481286,
+      "updated_at_unix_micros": 1778979669481286,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Happen late afternoon on a Saturday....they were able to come out and replace my hot water heater before 8:00.  Completed the job in less than 3 hrs. Chris and Bobby were great.",
+      "text_translated": "",
+      "reply_text_original": "Thank you Mr. Vedros, for your review and your business we appreciate you.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1779109215000000,
+      "reply_updated_at_unix_micros": 1779109569000000,
+      "published_at": "2026-05-17T01:01:09.481286Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
